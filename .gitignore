@@ -1,0 +1,45 @@
+# ---- 构建产物 / 依赖 ----
+node_modules/
+dist/
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+mvnw
+mvnw.cmd
+
+# ---- 日志 / 临时 ----
+*.log
+logs/
+tmp/
+temp/
+
+# ---- IDE / 系统 ----
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+.qoder-office-docx-locks/
+
+# ---- 本地环境 / 密钥（绝不提交）----
+.env
+.env.*
+*.pem
+*.key
+application-local.yml
+application-local.properties
+
+# ---- 个人文档 / 参考资料（不上传）----
+*.docx
+*.doc
+*.pdf
+开题报告*
+闵博文*
+thesis_format.*
+rtb_ref/
+rtb_readme.md
+docs_scratch/
+新建 Text Document.txt

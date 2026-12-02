@@ -1,0 +1,70 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: lighting
+  datasource:
+    url: jdbc:mysql://localhost:3306/lighting?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USER:root}
+    password: ${DB_PASS:root123}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 30MB
+  task:
+    scheduling:
+      pool:
+        size: 2
+
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+      id-type: auto
+  configuration:
+    map-underscore-to-camel-case: true
+
+sa-token:
+  token-name: satoken
+  timeout: 86400
+  active-timeout: -1
+  is-concurrent: true
+  is-read-cookie: false
+  token-style: uuid
+
+springdoc:
+  swagger-ui:
+    path: /doc.html
+  api-docs:
+    path: /v3/api-docs
+
+app:
+  dispatch:
+    weights:
+      load: 0.25
+      distance: 0.30
+      rating: 0.25
+      response: 0.20
+    top-n: 3
+    max-load: 5
+  timeout-alert:
+    scan-interval-minutes: 10
+    pending-assign-hours: 2
+    assigned-no-response-hours: 1
+    checkin-grace-minutes: 30
+    quote-confirm-hours: 24
+  oss:
+    endpoint: ${OSS_ENDPOINT:}
+    bucket: ${OSS_BUCKET:}
+    access-key-id: ${OSS_AK:}
+    access-key-secret: ${OSS_SK:}
+    dir: lighting/
+    presign-expire-seconds: 3600

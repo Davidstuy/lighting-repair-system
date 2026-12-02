@@ -1,0 +1,333 @@
+/* ============================================================
+   设计系统「一盏暖灯」
+   墨棕暗色 + 宣纸米白 + 琥珀金主色，衬线中文标题
+   ============================================================ */
+:root {
+  /* 色板 */
+  --ink: #241c13;
+  --ink-2: #382d1f;
+  --ink-3: #4d3f2c;
+  --paper: #f6f1e6;
+  --card: #fffdf7;
+  --amber: #d98a24;
+  --amber-deep: #b06f14;
+  --glow: #ffc95e;
+  --text-strong: #241c13;
+  --text: #4a4136;
+  --muted: #9a8f7d;
+  --line: #e8dfcd;
+  --danger: #c2453a;
+  --success: #5f8f62;
+  --warning: #e0a63c;
+
+  /* 字体 */
+  --font-display: 'Noto Serif SC', 'Songti SC', 'STZhongsong', 'SimSun', serif;
+  --font-body: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+  /* 质感 */
+  --shadow-card: 0 1px 2px rgba(36, 28, 19, 0.05), 0 8px 24px -12px rgba(36, 28, 19, 0.18);
+  --shadow-pop: 0 12px 40px -12px rgba(36, 28, 19, 0.35);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+
+  /* ---- Vant 主题 ---- */
+  --van-base-font: var(--font-body);
+  --van-primary-color: var(--amber);
+  --van-success-color: var(--success);
+  --van-danger-color: var(--danger);
+  --van-warning-color: var(--warning);
+  --van-background: var(--paper);
+  --van-background-2: var(--card);
+  --van-text-color: var(--text-strong);
+  --van-text-color-2: #7a7164;
+  --van-text-color-3: #a89d8c;
+  --van-border-color: var(--line);
+  --van-active-color: #f3ecdd;
+  --van-border-radius-sm: 6px;
+  --van-border-radius-md: 10px;
+  --van-border-radius-lg: 16px;
+  --van-cell-background: var(--card);
+  --van-cell-font-size: 14px;
+  --van-cell-line-height: 22px;
+  --van-cell-group-inset-radius: 14px;
+  --van-cell-group-title-color: var(--muted);
+  --van-cell-group-title-font-size: 13px;
+  --van-field-label-color: #7a7164;
+  --van-nav-bar-background: var(--card);
+  --van-nav-bar-title-text-color: var(--text-strong);
+  --van-nav-bar-icon-color: var(--text-strong);
+  --van-nav-bar-arrow-size: 17px;
+  --van-nav-bar-height: 48px;
+  --van-button-primary-background: var(--amber);
+  --van-button-primary-border-color: var(--amber);
+  --van-button-border-radius: 10px;
+  --van-button-default-color: var(--text-strong);
+  --van-tabbar-background: var(--card);
+  --van-tabbar-item-active-background: var(--card);
+  --van-tabbar-item-active-color: var(--amber-deep);
+  --van-tabbar-item-text-color: #8d8271;
+  --van-card-background: var(--card);
+  --van-card-radius: 14px;
+  --van-tag-primary-color: var(--amber);
+  --van-tag-success-color: var(--success);
+  --van-tag-danger-color: var(--danger);
+  --van-tag-warning-color: var(--warning);
+  --van-tag-default-color: #8d8271;
+  --van-dialog-radius: 16px;
+  --van-dialog-confirm-button-text-color: var(--amber-deep);
+  --van-popup-round-radius: 20px;
+  --van-empty-description-color: var(--muted);
+  --van-steps-background: var(--card);
+  --van-step-text-color: var(--text);
+  --van-step-finish-text-color: var(--amber-deep);
+  --van-step-active-color: var(--amber);
+  --van-step-finish-line-color: var(--amber);
+  --van-rate-icon-full-color: var(--glow);
+  --van-notice-bar-background: #fbf3df;
+  --van-notice-bar-text-color: #8a6a2f;
+
+  /* ---- Element Plus 主题 ---- */
+  --el-font-family: var(--font-body);
+  --el-color-primary: var(--amber-deep);
+  --el-color-primary-light-3: #c98f3f;
+  --el-color-primary-light-5: #d9ab6b;
+  --el-color-primary-light-7: #e8c797;
+  --el-color-primary-light-8: #f0d8b3;
+  --el-color-primary-light-9: #f8e9d0;
+  --el-color-primary-dark-2: #8e5a10;
+  --el-color-success: var(--success);
+  --el-color-success-light-9: #eef4ee;
+  --el-color-warning: var(--warning);
+  --el-color-warning-light-9: #fbf3e2;
+  --el-color-danger: var(--danger);
+  --el-color-danger-light-9: #f9ecea;
+  --el-color-error: var(--danger);
+  --el-color-error-light-9: #f9ecea;
+  --el-color-info: #8d8271;
+  --el-color-info-light-9: #f3efe6;
+  --el-text-color-primary: var(--text-strong);
+  --el-text-color-regular: var(--text);
+  --el-text-color-secondary: #7a7164;
+  --el-text-color-placeholder: #a89d8c;
+  --el-border-color: #ddd3bd;
+  --el-border-color-light: var(--line);
+  --el-border-color-lighter: #efe8d8;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-bg-color: var(--card);
+  --el-bg-color-page: var(--paper);
+  --el-bg-color-overlay: var(--card);
+  --el-fill-color-light: #f6f1e6;
+  --el-fill-color-lighter: #faf6ee;
+  --el-fill-color-blank: var(--card);
+  --el-mask-color: rgba(36, 28, 19, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  color: var(--text-strong);
+  font-weight: 700;
+}
+
+::selection {
+  background: rgba(217, 138, 36, 0.25);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4c8ae;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ============ 吊灯组件（LampMark） ============ */
+.lamp {
+  position: relative;
+  width: 1em;
+  height: 1.9em;
+  pointer-events: none;
+}
+.lamp .lamp-cord {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 2px;
+  height: 0.62em;
+  margin-left: -1px;
+  background: linear-gradient(#00000000, #6b5a3e);
+}
+.lamp .lamp-shade {
+  position: absolute;
+  left: 50%;
+  top: 0.58em;
+  width: 0.86em;
+  height: 0.42em;
+  transform: translateX(-50%);
+  background: linear-gradient(160deg, #4d3f2c, #241c13 70%);
+  clip-path: polygon(28% 0, 72% 0, 100% 100%, 0 100%);
+  border-radius: 2px;
+}
+.lamp .lamp-shade::after {
+  content: '';
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: 0;
+  height: 3px;
+  background: var(--glow);
+  filter: blur(1px);
+}
+.lamp .lamp-bulb {
+  position: absolute;
+  left: 50%;
+  top: 0.96em;
+  width: 0.26em;
+  height: 0.26em;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #fff6dd, var(--glow) 60%, #e8a33d);
+  box-shadow:
+    0 0 0.35em 0.1em rgba(255, 201, 94, 0.75),
+    0 0 1em 0.35em rgba(255, 201, 94, 0.35);
+  animation: lamp-breathe 3.6s ease-in-out infinite;
+}
+.lamp .lamp-cone {
+  position: absolute;
+  left: 50%;
+  top: 1.05em;
+  width: 1.7em;
+  height: 0.85em;
+  transform: translateX(-50%);
+  background: linear-gradient(rgba(255, 201, 94, 0.32), rgba(255, 201, 94, 0));
+  clip-path: polygon(38% 0, 62% 0, 100% 100%, 0 100%);
+}
+@keyframes lamp-breathe {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0.35em 0.1em rgba(255, 201, 94, 0.75),
+      0 0 1em 0.35em rgba(255, 201, 94, 0.35);
+  }
+  50% {
+    box-shadow:
+      0 0 0.45em 0.14em rgba(255, 201, 94, 0.9),
+      0 0 1.3em 0.45em rgba(255, 201, 94, 0.45);
+  }
+}
+
+/* ============ 暗色灯光场景（登录页共用） ============ */
+.lamp-scene {
+  position: relative;
+  min-height: 100vh;
+  background:
+    radial-gradient(120% 70% at 50% -10%, #4d3f2c 0%, #241c13 55%, #191309 100%);
+  overflow: hidden;
+}
+.lamp-scene::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  pointer-events: none;
+}
+.lamp-scene::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 560px;
+  height: 420px;
+  transform: translateX(-50%);
+  background: radial-gradient(50% 60% at 50% 20%, rgba(255, 201, 94, 0.16), transparent 70%);
+  pointer-events: none;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.rise-in {
+  animation: rise-in 0.6s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+}
+
+/* ============ 管理端通用质感 ============ */
+.el-table {
+  --el-table-border-color: var(--el-border-color-lighter);
+  --el-table-header-bg-color: #f6f1e6;
+  --el-table-header-text-color: #6b5f4d;
+  --el-table-row-hover-bg-color: #faf3e3;
+  --el-table-tr-bg-color: var(--card);
+  font-size: 13px;
+}
+.el-table th.el-table__cell {
+  font-weight: 600;
+}
+.el-card {
+  --el-card-border-color: var(--el-border-color-lighter);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card) !important;
+}
+.el-dialog {
+  border-radius: 16px;
+  box-shadow: var(--shadow-pop);
+}
+.el-dialog__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--text-strong);
+}
+.el-button--primary {
+  --el-button-hover-bg-color: #c98f3f;
+  --el-button-hover-border-color: #c98f3f;
+}
+.el-main {
+  background:
+    linear-gradient(rgba(246, 241, 230, 0.92), rgba(246, 241, 230, 0.92)),
+    var(--grain);
+}
+.el-main h3 {
+  margin: 4px 0 16px;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+.el-descriptions__label {
+  color: #7a7164;
+}
+.el-timeline-item__node--normal {
+  background: var(--amber);
+}
