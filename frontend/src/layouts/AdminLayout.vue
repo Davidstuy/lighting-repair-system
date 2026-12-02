@@ -16,6 +16,7 @@
         <el-menu-item index="/admin/customers">客户管理</el-menu-item>
         <el-menu-item index="/admin/notices">公告管理</el-menu-item>
         <el-menu-item index="/admin/service-types">服务类型</el-menu-item>
+        <el-menu-item index="/admin/products">商品管理</el-menu-item>
       </el-menu>
       <div class="side-foot">让每一盏灯，都有人守护</div>
     </el-aside>
@@ -49,7 +50,8 @@ const TITLES = {
   '/admin/workers': '师傅管理',
   '/admin/customers': '客户管理',
   '/admin/notices': '公告管理',
-  '/admin/service-types': '服务类型'
+  '/admin/service-types': '服务类型',
+  '/admin/products': '商品管理'
 }
 const pageTitle = computed(() => TITLES[route.path] || '管理后台')
 

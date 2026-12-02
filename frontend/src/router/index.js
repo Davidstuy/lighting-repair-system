@@ -18,7 +18,8 @@ const routes = [
       { path: 'workers', component: () => import('../views/admin/WorkersView.vue') },
       { path: 'customers', component: () => import('../views/admin/CustomersView.vue') },
       { path: 'notices', component: () => import('../views/admin/NoticesView.vue') },
-      { path: 'service-types', component: () => import('../views/admin/ServiceTypesView.vue') }
+      { path: 'service-types', component: () => import('../views/admin/ServiceTypesView.vue') },
+      { path: 'products', component: () => import('../views/admin/ProductsView.vue') }
     ]
   },
   {
